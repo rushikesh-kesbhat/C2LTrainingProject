@@ -1,0 +1,137 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 1048576 bytes for AllocateHeap
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   In 32 bit mode, the process size limit was hit
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Use 64 bit Java on a 64 bit OS
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (memory/allocation.inline.hpp:60), pid=8052, tid=15572
+#
+# JRE version: 7.0_25-b16
+# Java VM: Java HotSpot(TM) 64-Bit Server VM (23.25-b01 mixed mode windows-amd64 compressed oops)
+# Failed to write core dump. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x000000000332e000):  JavaThread "Unknown thread" [_thread_in_vm, id=15572, stack(0x0000000003130000,0x0000000003230000)]
+
+Stack: [0x0000000003130000,0x0000000003230000]
+
+---------------  P R O C E S S  ---------------
+
+Java Threads: ( => current thread )
+
+Other Threads:
+
+=>0x000000000332e000 (exited) JavaThread "Unknown thread" [_thread_in_vm, id=15572, stack(0x0000000003130000,0x0000000003230000)]
+
+VM state:not at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap
+ PSYoungGen      total 75392K, used 1292K [0x00000007abd60000, 0x00000007b1180000, 0x0000000800000000)
+  eden space 64640K, 2% used [0x00000007abd60000,0x00000007abea33a0,0x00000007afc80000)
+  from space 10752K, 0% used [0x00000007b0700000,0x00000007b0700000,0x00000007b1180000)
+  to   space 10752K, 0% used [0x00000007afc80000,0x00000007afc80000,0x00000007b0700000)
+ ParOldGen       total 172352K, used 0K [0x0000000703800000, 0x000000070e050000, 0x00000007abd60000)
+  object space 172352K, 0% used [0x0000000703800000,0x0000000703800000,0x000000070e050000)
+ PSPermGen       total 21248K, used 709K [0x00000006fe600000, 0x00000006ffac0000, 0x0000000703800000)
+  object space 21248K, 3% used [0x00000006fe600000,0x00000006fe6b1418,0x00000006ffac0000)
+
+Card table byte_map: [0x0000000006430000,0x0000000006c40000] byte_map_base: 0x0000000002c3d000
+
+Polling page: 0x00000000017d0000
+
+Code Cache  [0x0000000003430000, 0x00000000036a0000, 0x0000000006430000)
+ total_blobs=39 nmethods=0 adapters=20 free_code_cache=48889Kb largest_free_block=50062848
+
+Compilation events (0 events):
+No events
+
+GC Heap History (0 events):
+No events
+
+Deoptimization events (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+Events (10 events):
+Event: 0.029 loading class 0x000000000334c360
+Event: 0.029 loading class 0x000000000334c360 done
+Event: 0.029 loading class 0x000000000334c4e0
+Event: 0.029 loading class 0x000000000334c4e0 done
+Event: 0.029 loading class 0x000000000334c510
+Event: 0.029 loading class 0x000000000334c510 done
+Event: 0.030 loading class 0x0000000003345e50
+Event: 0.030 loading class 0x0000000003345e50 done
+Event: 0.030 loading class 0x0000000003346150
+Event: 0.030 loading class 0x0000000003346150 done
+
+
+Dynamic libraries:
+0x00007ff7cd440000 - 0x00007ff7cd473000 	C:\Program Files\Java\jdk1.7.0_25\bin\javaw.exe
+0x00007ffbe1240000 - 0x00007ffbe14a0000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ffbe0110000 - 0x00007ffbe01d7000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ffbdeaa0000 - 0x00007ffbdee6a000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ffbe0d00000 - 0x00007ffbe0db2000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ffbe0b00000 - 0x00007ffbe0ba9000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ffbe0c50000 - 0x00007ffbe0cf6000 	C:\WINDOWS\System32\sechost.dll
+0x00007ffbdf2b0000 - 0x00007ffbdf3c6000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007ffbdf3d0000 - 0x00007ffbdf59c000 	C:\WINDOWS\System32\USER32.dll
+0x00007ffbde420000 - 0x00007ffbde447000 	C:\WINDOWS\System32\win32u.dll
+0x00007ffbe11d0000 - 0x00007ffbe11fa000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ffbdef00000 - 0x00007ffbdf031000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ffbde930000 - 0x00007ffbde9d3000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ffbde5d0000 - 0x00007ffbde71b000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007ffbb3600000 - 0x00007ffbb3897000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.3624_none_3e086962e3345f24\COMCTL32.dll
+0x00007ffbe00d0000 - 0x00007ffbe00ff000 	C:\WINDOWS\System32\IMM32.DLL
+0x0000000050830000 - 0x0000000050901000 	C:\Program Files\Java\jdk1.7.0_25\jre\bin\msvcr100.dll
+0x0000000074870000 - 0x0000000074f7f000 	C:\Program Files\Java\jdk1.7.0_25\jre\bin\server\jvm.dll
+0x00007ffbe0bb0000 - 0x00007ffbe0bb8000 	C:\WINDOWS\System32\PSAPI.DLL
+0x00007ffbd10c0000 - 0x00007ffbd10f6000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007ffbd0c50000 - 0x00007ffbd0c5a000 	C:\WINDOWS\SYSTEM32\WSOCK32.dll
+0x00007ffbdff50000 - 0x00007ffbdffc4000 	C:\WINDOWS\System32\WS2_32.dll
+0x0000000050820000 - 0x000000005082f000 	C:\Program Files\Java\jdk1.7.0_25\jre\bin\verify.dll
+0x00000000507f0000 - 0x0000000050818000 	C:\Program Files\Java\jdk1.7.0_25\jre\bin\java.dll
+0x00000000507d0000 - 0x00000000507e5000 	C:\Program Files\Java\jdk1.7.0_25\jre\bin\zip.dll
+
+VM Arguments:
+jvm_args: -Dfile.encoding=Cp1252 
+java_command: com.c2lbiz.operations.AgentOperations
+Launcher Type: SUN_STANDARD
+
+Environment Variables:
+PATH=C:\ProgramData\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Users\aaransh.verma\AppData\Local\Microsoft\WindowsApps;
+USERNAME=Aaransh.Verma
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 151 Stepping 5, GenuineIntel
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS: Windows 8 , 64 bit Build 9200 
+
+CPU:total 12 (6 cores per cpu, 2 threads per core) family 6 model 151 stepping 5, cmov, cx8, fxsr, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, avx, avx2, ht, tsc, tscinvbit
+
+Memory: 4k page, physical 16540940k(6214160k free), swap 66872588k(6180k free)
+
+vm_info: Java HotSpot(TM) 64-Bit Server VM (23.25-b01) for windows-amd64 JRE (1.7.0_25-b16), built on Jun 12 2013 16:42:02 by "java_re" with unknown MS VC++:1600
+
+time: Mon May 05 14:48:07 2025
+elapsed time: 0 seconds
+
